@@ -13,7 +13,7 @@
     <br>
     For Android 5.0 & 6.0, latest available version is [v4.2.4](https://github.com/aliernfrog/lac-tool/releases/download/v4.2.4/lactool.apk) - can receive fixes and minor features<br>
     <br>
-    For Android 4.3 ONLY, [LAC Tool Legacy](https://github.com/aliernfrog/lac-tool-legacy/releases/latest/download/lactool-legacy.apk) is available - UNMAINTAINED
+    For Android 4.3 & 4.4, [LAC Tool Legacy](https://github.com/aliernfrog/lac-tool-legacy/releases/latest/download/lactool-legacy.apk) is available - UNMAINTAINED
   </sub>
 
   <br>
